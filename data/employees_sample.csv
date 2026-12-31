@@ -1,0 +1,6 @@
+employee_id,full_name,email,department,status
+EMP001,John Smith,john@example.com,IT,active
+EMP002,Maria Silva,maria@example.com,HR,active
+EMP003,David Brown,david@example.com,Finance,inactive
+EMP004,Anna Costa,anna@example.com,IT,active
+EMP005,James Wilson,james@example.com,Support,inactive
